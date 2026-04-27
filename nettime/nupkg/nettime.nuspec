@@ -2,17 +2,17 @@
 <package>
   <metadata>
     <id>nettime</id>
-    <version>3.14.20161102</version>
+    <version>3.14.20260427</version>
     <owners>Roel van der Steen</owners>
     <title>NetTime</title>
     <authors>Mark Griffiths</authors>
-    <projectUrl>http://www.timesynctool.com/</projectUrl>
-    <iconUrl>https://cdn.rawgit.com/roelvandersteen/chocolatey/master/nettime/nettime.png</iconUrl>
+    <projectUrl>https://www.timesynctool.com/</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/roelvandersteen/chocolatey/nettime/nettime.png</iconUrl>
     <copyright>© 1997, 2000 Graham Mainwaring, © 2011, 2012 Mark Griffiths</copyright>
-    <licenseUrl>https://cdn.rawgit.com/roelvandersteen/chocolatey/master/nettime/bsd-license.html</licenseUrl>
+    <licenseUrl>https://cdn.jsdelivr.net/gh/roelvandersteen/chocolatey/nettime/bsd-license.html</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <tags>net time timesynctool ntp sntp client admin</tags>
     <summary>NetTime is a Simple Network Time Protocol (SNTP) client</summary>
-    <description>NetTime is a Simple Network Time Protocol (SNTP) client for Windows 95/98/Me/NT/2000/XP/Vista/7/8 and Server 2003/2008/2012. (32 bit and 64 bit operating systems are both supported) If you're looking for a program to keep your system time accurate, you've just found it!</description>
+    <description>NetTime is a Simple Network Time Protocol (SNTP) client for Windows 95/98/Me/NT/2000/XP/Vista/7/8/10/11 and Server 2003/2008/2012/2016/2019/2022. (32 bit and 64 bit operating systems are both supported and future versions are expected to work without needing to update NetTime) If you're looking for a program to keep your system time accurate, you've just found it!</description>
   </metadata>
 </package>

@@ -4,10 +4,10 @@ $packageArgs = @{
   packageName   = 'nettime'
   unzipLocation = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
   fileType      = 'exe'
-  url           = 'http://www.timesynctool.com/NetTimeSetup-314.exe'
+  url           = 'https://www.timesynctool.com/NetTimeSetup-314.exe'
   softwareName  = 'NetTime'
-  checksum      = '107C0E40D46936B166F362090D34AA4C'
-  checksumType  = 'md5'
+  checksum      = '5E3A5CD4E7CE99C8A5701CBE50344CD0516BC9984681DE56F15ABDE414D9DBDE'
+  checksumType  = 'sha256'
   silentArgs   = '/silent'
   validExitCodes= @(0)
 }
