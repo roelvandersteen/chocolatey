@@ -4,21 +4,9 @@ A collection of Chocolatey packages for Windows software distribution.
 
 ## Current Packages
 
-### [glogg](glogg/)
-
-A multi-platform GUI for searching and analyzing log files.
-
-### [gnumeric](gnumeric/)
-
-A powerful and easy-to-use spreadsheet application.
-
 ### [nettime](nettime/)
 
 A network time synchronization utility for keeping system time accurate.
-
-### [perfectxl-compare](perfectxl-compare/)
-
-A tool for comparing and analyzing Excel workbooks.
 
 ## Package Structure
 
@@ -30,7 +18,7 @@ package-name/
 │   ├── package-name.nuspec
 │   ├── tools/
 │   │   ├── chocolateyInstall.ps1
-│   │   └── chocolateyUninstall.ps1
+│   │   └── chocolateyuninstall.ps1
 │   └── [optional files/directories]
 └── [other files]
 ```
